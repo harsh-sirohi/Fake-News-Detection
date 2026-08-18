@@ -1,0 +1,7 @@
+﻿.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large generated model files
+*.pkl
